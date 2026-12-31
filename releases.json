@@ -1,0 +1,28 @@
+{
+ "currentRelease": "0.1.1",
+ "releases": [
+  {
+   "version": "0.1.1",
+   "updateTo": {
+    "version": "0.1.1",
+    "name": "0.1.1",
+    "notes": "",
+    "pub_date": "2026-12-30T02:19:34.274Z",
+    "url": "https://github.com/VictorCuerdo/vendorstatus-desktop/releases/download/v0.1.1/VendorStatus-0.1.1-macOS-arm64.zip",
+    "sha256": "03dbd3edbef68b39eb4550f0ce7dccac9c3a37e1db963a33b058e3607d64270a",
+    "size": 119398454
+   }
+  }
+ ],
+ "windows": {
+  "url": "https://github.com/VictorCuerdo/vendorstatus-desktop/releases/download/v0.1.1/VendorStatus-0.1.1-Windows-x64.update",
+  "manifest": {
+   "arch": "x64",
+   "platform": "win32",
+   "sha256": "135f0cfb2d3391baad25157b24a40fba180fb322ceb882344344457567aa57a3",
+   "signature": "vYvnbUrbIKUFvE4ueHZeWnT424e+Ph++nEwverovAVRRAwKgjovaZc9eUZ4dzw6D1KTp1v0Fkk9ZJsjhLFm9Cw==",
+   "size": 1498255,
+   "version": "0.1.1"
+  }
+ }
+}
